@@ -1,0 +1,27 @@
+{
+  "name": "daily-planner-ar",
+  "display_name_en": "Daily Planner (Arabic)",
+  "display_name_ar": "المخطط اليومي بالعربية",
+  "version": "1.0.0",
+  "author": "Abd Faith (abdfaith85)",
+  "category": "Productivity",
+  "category_ar": "الإنتاجية",
+  "description_en": "Turn a busy day into a realistic Arabic plan: top 3 priorities, time blocks, breaks and a shutdown review — in 5 minutes.",
+  "description_ar": "تحويل اليوم المزدحم إلى خطة عربية واقعية: أهم 3 أولويات وكتل زمنية وفترات راحة ومراجعة ختامية — في 5 دقائق.",
+  "language": [
+    "ar",
+    "en"
+  ],
+  "permissions": [
+    "read the user's tasks and calendar text",
+    "write plans only — never create or delete calendar events without approval"
+  ],
+  "tested_date": "2026-11-30",
+  "tested_by": "Abd Faith (abdfaith85)",
+  "license": "MIT",
+  "tags": [
+    "productivity",
+    "arabic",
+    "ar"
+  ]
+}

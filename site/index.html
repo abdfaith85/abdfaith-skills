@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مهارات عبد الإيمان — Abdfaith Skills</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>مهارات عبد الإيمان</h1>
+  <p class="subtitle">Abdfaith Skills — Verified agent skills, Arabic-first · مهارات موثّقة ومختبَرة لوكلاء الذكاء الاصطناعي</p>
+  <p class="meta"><span id="count"></span> · MIT · <span id="updated"></span></p>
+  <div class="controls">
+    <input id="search" type="search" placeholder="ابحث عن مهارة… / Search skills…" aria-label="Search skills">
+    <select id="category" aria-label="Filter by category">
+      <option value="">كل الفئات / All categories</option>
+    </select>
+    <button id="langToggle" type="button">English</button>
+  </div>
+</header>
+<main>
+  <div id="grid" class="grid" aria-live="polite"></div>
+  <p id="empty" class="empty" hidden>لا نتائج مطابقة. جرّب كلمة أخرى. / No matching skills. Try another word.</p>
+</main>
+<footer>
+  <p>كل مهارة مكتوبة بصياغة أصلية، مع إصدار وسجل تغييرات وملاحظات فحص أمان. راجع <code>SECURITY.md</code> لكل مهارة قبل استخدامها في بيانات حساسة.</p>
+  <p>Every skill is originally worded, versioned, and security-reviewed. See each skill's <code>SECURITY.md</code> before using it with sensitive data. · © 2026 Abd Faith (abdfaith85) — MIT</p>
+</footer>
+<script>
+/* Embedded fallback copy of registry.json (used when opened via file:// and fetch is blocked).
+   The live source of truth is registry.json; this copy is regenerated with it. */
+const FALLBACK = {"marketplace": "abdfaith-skills", "version": "1.0.0", "updated": "2026-11-30", "author": "Abd Faith (abdfaith85)", "license": "MIT", "skills": [{"name": "arabic-writing", "display_name_en": "Arabic Writing", "display_name_ar": "الكتابة بالعربية", "version": "1.0.0", "category": "Writing", "category_ar": "الكتابة", "description_en": "Write clear, correct, natural Modern Standard Arabic for articles, posts, messages and documents — with the right register for the audience.", "description_ar": "كتابة نصوص عربية فصيحة واضحة وسليمة، بأسلوب طبيعي ومناسب للجمهور، للمقالات والمنشورات والرسائل والمستندات.", "author": "Abd Faith (abdfaith85)", "tested_date": "2026-11-30", "path": "skills/arabic-writing/SKILL.md"}, {"name": "code-review-ar", "display_name_en": "Code Review (Arabic)", "display_name_ar": "مراجعة الكود بالعربية", "version": "1.0.0", "category": "Development", "category_ar": "التطوير", "description_en": "Review code or a diff and explain findings in clear Arabic: bugs, security risks, readability and performance — with concrete fixes.", "description_ar": "مراجعة الكود أو التعديلات وشرح الملاحظات بالعربية الواضحة: الأخطاء والمخاطر الأمنية وسهولة القراءة والأداء — مع إصلاحات عملية.", "author": "Abd Faith (abdfaith85)", "tested_date": "2026-11-30", "path": "skills/code-review-ar/SKILL.md"}, {"name": "git-workflow", "display_name_en": "Git Workflow", "display_name_ar": "سير عمل Git", "version": "1.0.0", "category": "Development", "category_ar": "التطوير", "description_en": "A safe, simple Git routine: branching, clear commits, clean history, pull requests and conflict resolution — without losing work.", "description_ar": "روتين Git آمن وبسيط: الفروع والالتزامات الواضحة والتاريخ النظيف وطلبات الدمج وحل التعارضات — دون فقدان العمل.", "author": "Abd Faith (abdfaith85)", "tested_date": "2026-11-30", "path": "skills/git-workflow/SKILL.md"}, {"name": "pdf-summary-ar", "display_name_en": "PDF Summary (Arabic)", "display_name_ar": "تلخيص PDF بالعربية", "version": "1.0.0", "category": "Documents", "category_ar": "المستندات", "description_en": "Turn a PDF into a faithful Arabic summary: main ideas, key numbers and quotes, with page references — without adding invented facts.", "description_ar": "تحويل ملف PDF إلى ملخّص عربي أمين: الأفكار الرئيسة والأرقام المهمة والاقتباسات، مع الإشارة إلى الصفحات — دون إضافة حقائق مخترعة.", "author": "Abd Faith (abdfaith85)", "tested_date": "2026-11-30", "path": "skills/pdf-summary-ar/SKILL.md"}, {"name": "youtube-script-ar", "display_name_en": "YouTube Script (Arabic)", "display_name_ar": "سيناريو يوتيوب بالعربية", "version": "1.0.0", "category": "Content", "category_ar": "المحتوى", "description_en": "Write Arabic video scripts that hook in 5 seconds, teach one clear idea, and end with a call to action — with fact-checking built in.", "description_ar": "كتابة سيناريوهات فيديو عربية تجذب في أول 5 ثوانٍ، وتعلّم فكرة واحدة واضحة، وتنتهي بدعوة للتفاعل — مع التحقق من الحقائق أولاً.", "author": "Abd Faith (abdfaith85)", "tested_date": "2026-11-30", "path": "skills/youtube-script-ar/SKILL.md"}, {"name": "social-post-ar", "display_name_en": "Social Post (Arabic)", "display_name_ar": "منشور تواصل بالعربية", "version": "1.0.0", "category": "Content", "category_ar": "المحتوى", "description_en": "Write platform-ready Arabic posts for X, Instagram, Facebook and LinkedIn — same message, right length and tone for each.", "description_ar": "كتابة منشورات عربية جاهزة لمنصات إكس وإنستغرام وفيسبوك ولينكدإن — الرسالة نفسها، بالطول والنبرة المناسبين لكل منصة.", "author": "Abd Faith (abdfaith85)", "tested_date": "2026-11-30", "path": "skills/social-post-ar/SKILL.md"}, {"name": "spreadsheet-helper", "display_name_en": "Spreadsheet Helper", "display_name_ar": "مساعد الجداول", "version": "1.0.0", "category": "Productivity", "category_ar": "الإنتاجية", "description_en": "Build and fix spreadsheets: formulas, clean tables, budgets, trackers and charts — explained in plain Arabic, step by step.", "description_ar": "بناء الجداول وإصلاحها: الصيغ والجداول النظيفة والميزانيات وأدوات التتبع والرسوم البيانية — بشرح عربي مبسّط خطوة بخطوة.", "author": "Abd Faith (abdfaith85)", "tested_date": "2026-11-30", "path": "skills/spreadsheet-helper/SKILL.md"}, {"name": "security-check", "display_name_en": "Security Check", "display_name_ar": "فحص الأمان", "version": "1.0.0", "category": "Security", "category_ar": "الأمان", "description_en": "A plain-language security checklist for accounts, devices and small projects: passwords, 2FA, secrets, permissions and backups.", "description_ar": "قائمة أمان بلغة مبسّطة للحسابات والأجهزة والمشاريع الصغيرة: كلمات المرور والمصادقة الثنائية والأسرار والأذونات والنسخ الاحتياطية.", "author": "Abd Faith (abdfaith85)", "tested_date": "2026-11-30", "path": "skills/security-check/SKILL.md"}, {"name": "api-testing", "display_name_en": "API Testing", "display_name_ar": "اختبار واجهات API", "version": "1.0.0", "category": "Development", "category_ar": "التطوير", "description_en": "Test an API methodically: happy path, errors, auth, pagination and limits — with ready curl examples and a clear pass/fail table.", "description_ar": "اختبار واجهة API بمنهجية: المسار السعيد والأخطاء والمصادقة والترقيم والحدود — مع أمثلة curl جاهزة وجدول نجاح/فشل واضح.", "author": "Abd Faith (abdfaith85)", "tested_date": "2026-11-30", "path": "skills/api-testing/SKILL.md"}, {"name": "daily-planner-ar", "display_name_en": "Daily Planner (Arabic)", "display_name_ar": "المخطط اليومي بالعربية", "version": "1.0.0", "category": "Productivity", "category_ar": "الإنتاجية", "description_en": "Turn a busy day into a realistic Arabic plan: top 3 priorities, time blocks, breaks and a shutdown review — in 5 minutes.", "description_ar": "تحويل اليوم المزدحم إلى خطة عربية واقعية: أهم 3 أولويات وكتل زمنية وفترات راحة ومراجعة ختامية — في 5 دقائق.", "author": "Abd Faith (abdfaith85)", "tested_date": "2026-11-30", "path": "skills/daily-planner-ar/SKILL.md"}, {"name": "email-drafting-ar", "display_name_en": "Email Drafting (Arabic)", "display_name_ar": "صياغة البريد بالعربية", "version": "1.0.0", "category": "Communication", "category_ar": "التواصل", "description_en": "Write professional Arabic emails — formal, friendly or follow-up — with a clear subject, one purpose, and a polite close.", "description_ar": "كتابة رسائل بريد عربية احترافية — رسمية أو ودودة أو للمتابعة — بموضوع واضح وهدف واحد وخاتمة مهذبة.", "author": "Abd Faith (abdfaith85)", "tested_date": "2026-11-30", "path": "skills/email-drafting-ar/SKILL.md"}, {"name": "prompt-crafting-ar", "display_name_en": "Prompt Crafting (Arabic)", "display_name_ar": "صياغة المطالبات بالعربية", "version": "1.0.0", "category": "AI", "category_ar": "الذكاء الاصطناعي", "description_en": "Turn a vague request into a sharp Arabic (or bilingual) prompt: role, task, context, format and a quality check — reusable as a template.", "description_ar": "تحويل الطلب الغامض إلى مطالبة عربية (أو ثنائية اللغة) دقيقة: الدور والمهمة والسياق والصيغة وفحص الجودة — قابلة لإعادة الاستخدام كقالب.", "author": "Abd Faith (abdfaith85)", "tested_date": "2026-11-30", "path": "skills/prompt-crafting-ar/SKILL.md"}]};
+
+let REGISTRY = null;
+let lang = 'ar';
+
+async function loadRegistry() {
+  try {
+    const res = await fetch('registry.json');
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    return await res.json();
+  } catch (e) {
+    if (FALLBACK) return FALLBACK;
+    throw e;
+  }
+}
+
+function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+function render() {
+  const q = document.getElementById('search').value.trim().toLowerCase();
+  const cat = document.getElementById('category').value;
+  const skills = REGISTRY.skills.filter(s => {
+    const hay = [s.name, s.display_name_en, s.display_name_ar, s.category, s.category_ar, s.description_en, s.description_ar].join(' ').toLowerCase();
+    return (!q || hay.includes(q)) && (!cat || s.category === cat);
+  });
+  const grid = document.getElementById('grid');
+  document.getElementById('empty').hidden = skills.length > 0;
+  document.getElementById('count').textContent =
+    lang === 'ar' ? skills.length + ' مهارة معروضة من ' + REGISTRY.skills.length : skills.length + ' of ' + REGISTRY.skills.length + ' skills shown';
+  grid.innerHTML = skills.map(s => {
+    const title = lang === 'ar' ? s.display_name_ar : s.display_name_en;
+    const desc = lang === 'ar' ? s.description_ar : s.description_en;
+    const catLabel = lang === 'ar' ? s.category_ar : s.category;
+    return `<article class="card">
+      <h2>${esc(title)}</h2>
+      <p class="slug"><code>${esc(s.name)}</code> · v${esc(s.version)}</p>
+      <p class="desc">${esc(desc)}</p>
+      <p class="tags"><span class="tag">${esc(catLabel)}</span><span class="tag">✓ ${lang === 'ar' ? 'مختبَرة' : 'tested'} ${esc(s.tested_date)}</span></p>
+      <p class="path"><code>skills/${esc(s.name)}/SKILL.md</code></p>
+    </article>`;
+  }).join('');
+}
+
+function initCategories() {
+  const sel = document.getElementById('category');
+  [...new Set(REGISTRY.skills.map(s => s.category))].sort().forEach(c => {
+    const ar = REGISTRY.skills.find(s => s.category === c).category_ar;
+    const opt = document.createElement('option');
+    opt.value = c; opt.textContent = ar + ' / ' + c;
+    sel.appendChild(opt);
+  });
+}
+
+document.getElementById('search').addEventListener('input', render);
+document.getElementById('category').addEventListener('change', render);
+document.getElementById('langToggle').addEventListener('click', () => {
+  lang = lang === 'ar' ? 'en' : 'ar';
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  document.getElementById('langToggle').textContent = lang === 'ar' ? 'English' : 'العربية';
+  document.getElementById('search').placeholder = lang === 'ar' ? 'ابحث عن مهارة… / Search skills…' : 'Search skills… / ابحث عن مهارة…';
+  render();
+});
+
+loadRegistry().then(data => {
+  REGISTRY = data;
+  document.getElementById('updated').textContent = 'Updated ' + data.updated + ' · v' + data.version;
+  initCategories();
+  render();
+}).catch(() => {
+  document.getElementById('grid').innerHTML = '<p class="empty">تعذّر تحميل registry.json. / Could not load registry.json.</p>';
+});
+</script>
+</body>
+</html>

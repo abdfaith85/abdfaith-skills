@@ -1,0 +1,28 @@
+{
+  "name": "code-review-ar",
+  "display_name_en": "Code Review (Arabic)",
+  "display_name_ar": "مراجعة الكود بالعربية",
+  "version": "1.0.0",
+  "author": "Abd Faith (abdfaith85)",
+  "category": "Development",
+  "category_ar": "التطوير",
+  "description_en": "Review code or a diff and explain findings in clear Arabic: bugs, security risks, readability and performance — with concrete fixes.",
+  "description_ar": "مراجعة الكود أو التعديلات وشرح الملاحظات بالعربية الواضحة: الأخطاء والمخاطر الأمنية وسهولة القراءة والأداء — مع إصلاحات عملية.",
+  "language": [
+    "ar",
+    "en"
+  ],
+  "permissions": [
+    "read code and diffs",
+    "no execution of untrusted code",
+    "no network access required"
+  ],
+  "tested_date": "2026-11-30",
+  "tested_by": "Abd Faith (abdfaith85)",
+  "license": "MIT",
+  "tags": [
+    "development",
+    "arabic",
+    "ar"
+  ]
+}

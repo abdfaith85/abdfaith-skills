@@ -1,0 +1,72 @@
+/* Abdfaith Skills registry site — plain CSS, no external dependencies. */
+:root {
+  --bg: #f7f5f0;
+  --surface: #ffffff;
+  --text: #1d1a16;
+  --muted: #6b6259;
+  --accent: #0b6e4f;
+  --accent-soft: #e2f2ea;
+  --border: #e0d9cf;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+header { max-width: 960px; margin: 0 auto; padding: 2.5rem 1rem 1rem; }
+h1 { margin: 0 0 .25rem; font-size: 2rem; }
+.subtitle { margin: 0; color: var(--muted); }
+.meta { margin: .5rem 0 1.25rem; color: var(--muted); font-size: .9rem; }
+.controls { display: flex; flex-wrap: wrap; gap: .5rem; }
+.controls input, .controls select {
+  padding: .6rem .8rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font: inherit;
+  background: var(--surface);
+  color: var(--text);
+}
+.controls input { flex: 1 1 260px; }
+.controls button {
+  padding: .6rem 1rem;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+.controls button:hover { opacity: .9; }
+main { max-width: 960px; margin: 0 auto; padding: 0 1rem 2rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem 1.1rem;
+}
+.card h2 { margin: 0 0 .15rem; font-size: 1.15rem; }
+.slug { margin: 0 0 .5rem; color: var(--muted); font-size: .9rem; }
+.desc { margin: 0 0 .75rem; }
+.tags { margin: 0 0 .5rem; display: flex; flex-wrap: wrap; gap: .35rem; }
+.tag {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-radius: 999px;
+  padding: .1rem .6rem;
+  font-size: .8rem;
+}
+.path { margin: 0; color: var(--muted); font-size: .85rem; }
+.empty { text-align: center; color: var(--muted); padding: 2rem 0; }
+footer {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1rem 2rem;
+  color: var(--muted);
+  font-size: .9rem;
+}
+code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; font-size: .9em; }
+@media (max-width: 560px) { h1 { font-size: 1.6rem; } }

@@ -1,0 +1,27 @@
+{
+  "name": "pdf-summary-ar",
+  "display_name_en": "PDF Summary (Arabic)",
+  "display_name_ar": "تلخيص PDF بالعربية",
+  "version": "1.0.0",
+  "author": "Abd Faith (abdfaith85)",
+  "category": "Documents",
+  "category_ar": "المستندات",
+  "description_en": "Turn a PDF into a faithful Arabic summary: main ideas, key numbers and quotes, with page references — without adding invented facts.",
+  "description_ar": "تحويل ملف PDF إلى ملخّص عربي أمين: الأفكار الرئيسة والأرقام المهمة والاقتباسات، مع الإشارة إلى الصفحات — دون إضافة حقائق مخترعة.",
+  "language": [
+    "ar",
+    "en"
+  ],
+  "permissions": [
+    "read the supplied PDF/text",
+    "no sending or uploading the document anywhere"
+  ],
+  "tested_date": "2026-11-30",
+  "tested_by": "Abd Faith (abdfaith85)",
+  "license": "MIT",
+  "tags": [
+    "documents",
+    "arabic",
+    "ar"
+  ]
+}

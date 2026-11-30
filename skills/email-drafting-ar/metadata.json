@@ -1,0 +1,27 @@
+{
+  "name": "email-drafting-ar",
+  "display_name_en": "Email Drafting (Arabic)",
+  "display_name_ar": "صياغة البريد بالعربية",
+  "version": "1.0.0",
+  "author": "Abd Faith (abdfaith85)",
+  "category": "Communication",
+  "category_ar": "التواصل",
+  "description_en": "Write professional Arabic emails — formal, friendly or follow-up — with a clear subject, one purpose, and a polite close.",
+  "description_ar": "كتابة رسائل بريد عربية احترافية — رسمية أو ودودة أو للمتابعة — بموضوع واضح وهدف واحد وخاتمة مهذبة.",
+  "language": [
+    "ar",
+    "en"
+  ],
+  "permissions": [
+    "read user context and draft text",
+    "write drafts only — never send email"
+  ],
+  "tested_date": "2026-11-30",
+  "tested_by": "Abd Faith (abdfaith85)",
+  "license": "MIT",
+  "tags": [
+    "communication",
+    "arabic",
+    "ar"
+  ]
+}

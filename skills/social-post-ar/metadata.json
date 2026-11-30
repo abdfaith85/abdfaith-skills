@@ -1,0 +1,27 @@
+{
+  "name": "social-post-ar",
+  "display_name_en": "Social Post (Arabic)",
+  "display_name_ar": "منشور تواصل بالعربية",
+  "version": "1.0.0",
+  "author": "Abd Faith (abdfaith85)",
+  "category": "Content",
+  "category_ar": "المحتوى",
+  "description_en": "Write platform-ready Arabic posts for X, Instagram, Facebook and LinkedIn — same message, right length and tone for each.",
+  "description_ar": "كتابة منشورات عربية جاهزة لمنصات إكس وإنستغرام وفيسبوك ولينكدإن — الرسالة نفسها، بالطول والنبرة المناسبين لكل منصة.",
+  "language": [
+    "ar",
+    "en"
+  ],
+  "permissions": [
+    "read user topic and links",
+    "write drafts only — never post on the user's behalf without approval"
+  ],
+  "tested_date": "2026-11-30",
+  "tested_by": "Abd Faith (abdfaith85)",
+  "license": "MIT",
+  "tags": [
+    "content",
+    "arabic",
+    "ar"
+  ]
+}

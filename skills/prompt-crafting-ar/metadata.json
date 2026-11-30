@@ -1,0 +1,28 @@
+{
+  "name": "prompt-crafting-ar",
+  "display_name_en": "Prompt Crafting (Arabic)",
+  "display_name_ar": "صياغة المطالبات بالعربية",
+  "version": "1.0.0",
+  "author": "Abd Faith (abdfaith85)",
+  "category": "AI",
+  "category_ar": "الذكاء الاصطناعي",
+  "description_en": "Turn a vague request into a sharp Arabic (or bilingual) prompt: role, task, context, format and a quality check — reusable as a template.",
+  "description_ar": "تحويل الطلب الغامض إلى مطالبة عربية (أو ثنائية اللغة) دقيقة: الدور والمهمة والسياق والصيغة وفحص الجودة — قابلة لإعادة الاستخدام كقالب.",
+  "language": [
+    "ar",
+    "en"
+  ],
+  "permissions": [
+    "read user goal and examples",
+    "write prompts and templates",
+    "no sending prompts to external services"
+  ],
+  "tested_date": "2026-11-30",
+  "tested_by": "Abd Faith (abdfaith85)",
+  "license": "MIT",
+  "tags": [
+    "ai",
+    "arabic",
+    "ar"
+  ]
+}

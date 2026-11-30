@@ -1,0 +1,28 @@
+{
+  "name": "youtube-script-ar",
+  "display_name_en": "YouTube Script (Arabic)",
+  "display_name_ar": "سيناريو يوتيوب بالعربية",
+  "version": "1.0.0",
+  "author": "Abd Faith (abdfaith85)",
+  "category": "Content",
+  "category_ar": "المحتوى",
+  "description_en": "Write Arabic video scripts that hook in 5 seconds, teach one clear idea, and end with a call to action — with fact-checking built in.",
+  "description_ar": "كتابة سيناريوهات فيديو عربية تجذب في أول 5 ثوانٍ، وتعلّم فكرة واحدة واضحة، وتنتهي بدعوة للتفاعل — مع التحقق من الحقائق أولاً.",
+  "language": [
+    "ar",
+    "en"
+  ],
+  "permissions": [
+    "read user topic and sources",
+    "web search for fact-checking when sources are supplied",
+    "no publishing to YouTube"
+  ],
+  "tested_date": "2026-11-30",
+  "tested_by": "Abd Faith (abdfaith85)",
+  "license": "MIT",
+  "tags": [
+    "content",
+    "arabic",
+    "ar"
+  ]
+}

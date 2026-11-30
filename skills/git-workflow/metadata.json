@@ -1,0 +1,27 @@
+{
+  "name": "git-workflow",
+  "display_name_en": "Git Workflow",
+  "display_name_ar": "سير عمل Git",
+  "version": "1.0.0",
+  "author": "Abd Faith (abdfaith85)",
+  "category": "Development",
+  "category_ar": "التطوير",
+  "description_en": "A safe, simple Git routine: branching, clear commits, clean history, pull requests and conflict resolution — without losing work.",
+  "description_ar": "روتين Git آمن وبسيط: الفروع والالتزامات الواضحة والتاريخ النظيف وطلبات الدمج وحل التعارضات — دون فقدان العمل.",
+  "language": [
+    "ar",
+    "en"
+  ],
+  "permissions": [
+    "read git status/log/diff",
+    "suggest commands only — never force-push or rewrite shared history without explicit approval"
+  ],
+  "tested_date": "2026-11-30",
+  "tested_by": "Abd Faith (abdfaith85)",
+  "license": "MIT",
+  "tags": [
+    "development",
+    "arabic",
+    "ar"
+  ]
+}

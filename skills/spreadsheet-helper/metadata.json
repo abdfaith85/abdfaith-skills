@@ -1,0 +1,28 @@
+{
+  "name": "spreadsheet-helper",
+  "display_name_en": "Spreadsheet Helper",
+  "display_name_ar": "مساعد الجداول",
+  "version": "1.0.0",
+  "author": "Abd Faith (abdfaith85)",
+  "category": "Productivity",
+  "category_ar": "الإنتاجية",
+  "description_en": "Build and fix spreadsheets: formulas, clean tables, budgets, trackers and charts — explained in plain Arabic, step by step.",
+  "description_ar": "بناء الجداول وإصلاحها: الصيغ والجداول النظيفة والميزانيات وأدوات التتبع والرسوم البيانية — بشرح عربي مبسّط خطوة بخطوة.",
+  "language": [
+    "ar",
+    "en"
+  ],
+  "permissions": [
+    "read supplied sheet data or CSV",
+    "write formulas and example tables",
+    "no access to the user's live accounts"
+  ],
+  "tested_date": "2026-11-30",
+  "tested_by": "Abd Faith (abdfaith85)",
+  "license": "MIT",
+  "tags": [
+    "productivity",
+    "arabic",
+    "ar"
+  ]
+}

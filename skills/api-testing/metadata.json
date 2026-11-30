@@ -1,0 +1,27 @@
+{
+  "name": "api-testing",
+  "display_name_en": "API Testing",
+  "display_name_ar": "اختبار واجهات API",
+  "version": "1.0.0",
+  "author": "Abd Faith (abdfaith85)",
+  "category": "Development",
+  "category_ar": "التطوير",
+  "description_en": "Test an API methodically: happy path, errors, auth, pagination and limits — with ready curl examples and a clear pass/fail table.",
+  "description_ar": "اختبار واجهة API بمنهجية: المسار السعيد والأخطاء والمصادقة والترقيم والحدود — مع أمثلة curl جاهزة وجدول نجاح/فشل واضح.",
+  "language": [
+    "ar",
+    "en"
+  ],
+  "permissions": [
+    "read API docs and user-supplied endpoints",
+    "suggest test requests only — run them only on user-approved test endpoints"
+  ],
+  "tested_date": "2026-11-30",
+  "tested_by": "Abd Faith (abdfaith85)",
+  "license": "MIT",
+  "tags": [
+    "development",
+    "arabic",
+    "ar"
+  ]
+}

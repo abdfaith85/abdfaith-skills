@@ -1,0 +1,27 @@
+{
+  "name": "security-check",
+  "display_name_en": "Security Check",
+  "display_name_ar": "فحص الأمان",
+  "version": "1.0.0",
+  "author": "Abd Faith (abdfaith85)",
+  "category": "Security",
+  "category_ar": "الأمان",
+  "description_en": "A plain-language security checklist for accounts, devices and small projects: passwords, 2FA, secrets, permissions and backups.",
+  "description_ar": "قائمة أمان بلغة مبسّطة للحسابات والأجهزة والمشاريع الصغيرة: كلمات المرور والمصادقة الثنائية والأسرار والأذونات والنسخ الاحتياطية.",
+  "language": [
+    "ar",
+    "en"
+  ],
+  "permissions": [
+    "read user-described setup only",
+    "never ask for or store passwords, keys or codes"
+  ],
+  "tested_date": "2026-11-30",
+  "tested_by": "Abd Faith (abdfaith85)",
+  "license": "MIT",
+  "tags": [
+    "security",
+    "arabic",
+    "ar"
+  ]
+}

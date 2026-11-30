@@ -1,0 +1,29 @@
+# Dependencies / node
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build outputs
+dist/
+build/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Secrets — never commit these
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+secrets/
+
+# Local test artefacts
+/tmp/
+*.tmp
